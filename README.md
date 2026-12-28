@@ -1,10 +1,14 @@
-<p align="center"><img src="./cover.svg" width="570" alt="At-Taysir · School management"/></p>
+# At-Taysir Hifz Madrasa | School management system
 
-# At-Taysir
-
-[Project case study](https://mehedi-hasan-emon.vercel.app/projects/at-taysir) · [Mehedi Hasan Emon](https://github.com/mehedihasan53) · [Portfolio](https://mehedi-hasan-emon.vercel.app/)
+[Mehedi Hasan Emon](https://github.com/mehedihasan53) · [Portfolio](https://mehedi-hasan-emon.vercel.app/) · [Case study](https://mehedi-hasan-emon.vercel.app/projects/at-taysir)
 
 At-Taysir Hifz Madrasa needs to keep classroom records and assessment results together. A student can attend an ordinary class and also follow the Hifz curriculum. The design keeps a single student record across those activities.
+
+![At-Taysir Hifz Madrasa — Bangla school homepage and admissions information](https://raw.githubusercontent.com/mehedihasan53/portfolio_mehedi/4e9e7d5b0190d64f1a210e15dc622262a6eb29d5/public/images/projects/at-taysir-home.jpg)
+
+## What to look for
+
+The image shows the public homepage. Staff work with separate screens for class records and marks. A student taking part in Hifz should appear on the relevant class list without needing a second enrollment.
 
 ## Academic workflow
 
